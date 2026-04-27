@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+target/
+data/
+.idea/
+.vscode/
+*.log
+*.class
+*.tsbuildinfo
+backend/.mvn/wrapper/maven-wrapper.jar

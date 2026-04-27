@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/steriltrack}
+    username: ${DB_USER:steriltrack}
+    password: ${DB_PASSWORD:steriltrack}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
